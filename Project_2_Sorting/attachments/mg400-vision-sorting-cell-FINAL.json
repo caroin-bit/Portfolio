@@ -1,0 +1,1028 @@
+{
+  "version": 2,
+  "camera": {
+    "source": "real",
+    "index": 1,
+    "size": [
+      640,
+      480
+    ]
+  },
+  "areas": [
+    {
+      "name": "BLACK",
+      "rect": [
+        205,
+        202,
+        302,
+        340
+      ],
+      "rgb": {
+        "r_min": 0,
+        "r_max": 40,
+        "g_min": 0,
+        "g_max": 40,
+        "b_min": 0,
+        "b_max": 40
+      },
+      "min_pixels": 500
+    },
+    {
+      "name": "RED",
+      "rect": [
+        205,
+        202,
+        312,
+        340
+      ],
+      "rgb": {
+        "r_min": 130,
+        "r_max": 200,
+        "g_min": 10,
+        "g_max": 50,
+        "b_min": 10,
+        "b_max": 170
+      },
+      "min_pixels": 100
+    }
+  ],
+  "robot": {
+    "version": 1,
+    "points": [
+      {
+        "id": "83bd9ed067a5411c9f25e1f2fb75fa14",
+        "name": "APP_DISCARD",
+        "pose": [
+          295.2906716127726,
+          -232.83033805440542,
+          -138.30987548828125,
+          -133.7124786376953
+        ],
+        "joints": [
+          -38.25501510564789,
+          70.89197853628431,
+          54.392494758422764,
+          -95.45745849609375
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 4,
+        "recorded_at": "2026-12-10T16:27:29.645320+02:00"
+      },
+      {
+        "id": "654d99b18c774b359ef8489336dfc943",
+        "name": "DISCARD",
+        "pose": [
+          294.792574532912,
+          -232.92120084699926,
+          -170.660888671875,
+          -133.75115966796875
+        ],
+        "joints": [
+          -38.31293281728734,
+          80.18895301266596,
+          57.313271809936445,
+          -95.438232421875
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 4,
+        "recorded_at": "2026-12-10T16:28:00.605671+02:00"
+      },
+      {
+        "id": "d74ab304a27644b08da3baf6e2580204",
+        "name": "initial",
+        "pose": [
+          320.4498763372916,
+          6.425096623637755,
+          -24.770301818847656,
+          -87.14298248291016
+        ],
+        "joints": [
+          1.14864018621644,
+          29.75102900219905,
+          44.64099426065602,
+          -88.2916259765625
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-10T17:11:46.207773+02:00"
+      },
+      {
+        "id": "0b3384e6843345978c47ca2dab3ac382",
+        "name": "APP_SLOT_2",
+        "pose": [
+          306.05547463136025,
+          38.57296612685276,
+          -131.47303771972656,
+          -14.10274887084961
+        ],
+        "joints": [
+          7.183262514471791,
+          59.10239526464176,
+          73.57892519760405,
+          -21.2860107421875
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-10T17:37:06.243416+02:00"
+      },
+      {
+        "id": "1640bdc06c134335836782dfa3f20694",
+        "name": "DROP_SLOT_2",
+        "pose": [
+          305.30285356234987,
+          38.77182334492741,
+          -170.91673278808594,
+          -14.01553726196289
+        ],
+        "joints": [
+          7.237514548159372,
+          71.91404539298455,
+          79.25010215456479,
+          -21.2530517578125
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-10T17:37:20.905824+02:00"
+      },
+      {
+        "id": "5b0322458cfc47c6ac1541a4521358e4",
+        "name": "APP_PICK",
+        "pose": [
+          35.47496667376341,
+          -356.7851420681057,
+          -124.50638580322266,
+          2.8437576293945312
+        ],
+        "joints": [
+          -84.32177321061458,
+          63.77977716511258,
+          58.00423568939557,
+          87.16552734375
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-11T13:23:34.928716+02:00"
+      },
+      {
+        "id": "1a65f6867a594ccebb6e958698109fee",
+        "name": "PICK",
+        "pose": [
+          29.708632013918674,
+          -355.21342261395546,
+          -156.50094604492188,
+          0.5456390380859375
+        ],
+        "joints": [
+          -85.21913117323078,
+          72.67222636957426,
+          62.56877944362255,
+          85.7647705078125
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-11T13:23:52.855959+02:00"
+      },
+      {
+        "id": "d3c02a1744ad4fd09858db77916af93a",
+        "name": "APP_SLOT2",
+        "pose": [
+          321.9668030564872,
+          23.492306520734456,
+          -135.234619140625,
+          2.4263648986816406
+        ],
+        "joints": [
+          4.173191064299046,
+          61.804092942938496,
+          70.03155300698086,
+          -1.746826171875
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-11T13:29:22.941043+02:00"
+      },
+      {
+        "id": "f3476a5613bf4461a896649f2d6a224b",
+        "name": "SLOT2",
+        "pose": [
+          318.50518036791345,
+          23.713006955617164,
+          -171.35183715820312,
+          2.4918160438537598
+        ],
+        "joints": [
+          4.257868224987094,
+          72.88879607132337,
+          75.64999850998286,
+          -1.76605224609375
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-11T13:29:37.411037+02:00"
+      },
+      {
+        "id": "edb199375d084282b7429c9e829fbace",
+        "name": "APP_SLOT1.2",
+        "pose": [
+          252.96956086693868,
+          -8.405286891755123,
+          -134.37176513671875,
+          -3.572958469390869
+        ],
+        "joints": [
+          -1.9030367087099564,
+          57.47400805123114,
+          91.07140313651134,
+          -1.669921875
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-11T13:32:53.989041+02:00"
+      },
+      {
+        "id": "909120ca5c854727b4ff88c15744bcff",
+        "name": "DROP_SLOT1.2",
+        "pose": [
+          263.3140376233152,
+          -7.826588987585563,
+          -170.97030639648438,
+          -3.358713150024414
+        ],
+        "joints": [
+          -1.7025241247430207,
+          70.98174836084353,
+          93.52632506718967,
+          -1.65618896484375
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 6,
+        "recorded_at": "2026-12-11T13:33:11.134006+02:00"
+      },
+      {
+        "id": "7fb2bb6c6dd240aa889e69c4b559451c",
+        "name": "APP_SLOT_3.1",
+        "pose": [
+          335.10237931448796,
+          -36.541190607058965,
+          -134.07681274414062,
+          -7.832718372344971
+        ],
+        "joints": [
+          -6.22322145887873,
+          63.225635518927255,
+          65.69484550037554,
+          -1.6094970703125
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-11T13:34:18.962047+02:00"
+      },
+      {
+        "id": "e40e6552de9b41c39802838d45087d6f",
+        "name": "DROP_SLOT_3.1",
+        "pose": [
+          328.1174609444975,
+          -35.87723931921077,
+          -171.55494689941406,
+          -7.871553421020508
+        ],
+        "joints": [
+          -6.240083577457303,
+          73.92283223796484,
+          72.31664328939213,
+          -1.6314697265625
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-11T13:34:43.016666+02:00"
+      },
+      {
+        "id": "20919572b3ba4cc88f3d3377fd094ef4",
+        "name": "APP_SLOT_4",
+        "pose": [
+          354.67748062435595,
+          43.942712422737245,
+          -134.4412384033203,
+          6.049172878265381
+        ],
+        "joints": [
+          7.062661709855481,
+          66.39581946914241,
+          59.7269177404471,
+          -1.01348876953125
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-11T13:43:44.170231+02:00"
+      },
+      {
+        "id": "85f7ac60b3b94a6bb2d22c51d52841f1",
+        "name": "DROP_SLOT_4",
+        "pose": [
+          350.4614737686774,
+          43.752793203025746,
+          -171.6589813232422,
+          6.168609619140625
+        ],
+        "joints": [
+          7.116180607952689,
+          76.74310089286689,
+          64.95351399075584,
+          -0.94757080078125
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 6,
+        "recorded_at": "2026-12-11T13:43:52.650455+02:00"
+      },
+      {
+        "id": "9dc77ca448994e2ebfd618b1d90f5d9f",
+        "name": "APP_SLOT_5",
+        "pose": [
+          365.50323834594303,
+          -1.367983433850607,
+          -138.50015258789062,
+          -1.1757458448410034
+        ],
+        "joints": [
+          -0.21444216018401704,
+          68.95351138720874,
+          57.75021554739441,
+          -0.9613037109375
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-11T13:44:07.872011+02:00"
+      },
+      {
+        "id": "2418fdcda6ae465f95f9f1b3cc3251ad",
+        "name": "DROP_SLOT_5",
+        "pose": [
+          368.58530072750057,
+          -1.150776402089126,
+          -171.84188842773438,
+          -1.1401888132095337
+        ],
+        "joints": [
+          -0.17888508405094072,
+          79.23570968812778,
+          59.84510893035458,
+          -0.9613037109375
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-11T13:44:17.681502+02:00"
+      },
+      {
+        "id": "1a62fe11f54347edac674e999cfa7188",
+        "name": "APP_SLOT_6",
+        "pose": [
+          366.0935937458777,
+          -56.54004511031111,
+          -133.42794799804688,
+          -9.743532180786133
+        ],
+        "joints": [
+          -8.77948197861077,
+          68.4388310597359,
+          55.5971357324798,
+          -0.96405029296875
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-11T13:44:30.922938+02:00"
+      },
+      {
+        "id": "56d0e34e07f540eeb7df63fdde051dd9",
+        "name": "DROP_SLOT_6",
+        "pose": [
+          363.6108757064102,
+          -58.92391778656707,
+          -172.2180633544922,
+          -10.188159942626953
+        ],
+        "joints": [
+          -9.204883904924534,
+          79.30846065011431,
+          59.94875351227345,
+          -0.9832763671875
+        ],
+        "frame": {
+          "user": 0,
+          "tool": 0
+        },
+        "source": "real",
+        "host": "192.168.1.6",
+        "recorded_mode": 5,
+        "recorded_at": "2026-12-11T13:44:40.433684+02:00"
+      }
+    ],
+    "program": [],
+    "transfer": [
+      {
+        "type": "MoveJ",
+        "point": "@pick_approach"
+      },
+      {
+        "type": "MoveL",
+        "point": "@pick"
+      },
+      {
+        "type": "Grip"
+      },
+      {
+        "type": "MoveL",
+        "point": "@pick_approach"
+      },
+      {
+        "type": "MoveJ",
+        "point": "@place_approach"
+      },
+      {
+        "type": "MoveL",
+        "point": "@place"
+      },
+      {
+        "type": "Release"
+      },
+      {
+        "type": "MoveL",
+        "point": "@place_approach"
+      }
+    ],
+    "assignments": [
+      {
+        "pick_approach": "",
+        "pick": "",
+        "place_approach": "",
+        "place": ""
+      },
+      {
+        "pick_approach": "",
+        "pick": "",
+        "place_approach": "",
+        "place": ""
+      },
+      {
+        "pick_approach": "",
+        "pick": "",
+        "place_approach": "",
+        "place": ""
+      },
+      {
+        "pick_approach": "",
+        "pick": "",
+        "place_approach": "",
+        "place": ""
+      }
+    ],
+    "settings": {
+      "speed": 5,
+      "vacuum_channel": 1,
+      "pressure_channel": 2,
+      "vacuum_on": 1,
+      "pressure_on": 1,
+      "grip_wait": 0.3,
+      "pressure_wait": 0.3
+    }
+  },
+  "program": [
+    {
+      "type": "If",
+      "signal": "RED",
+      "equals": 1
+    },
+    {
+      "type": "MoveJ",
+      "point": "5b0322458cfc47c6ac1541a4521358e4"
+    },
+    {
+      "type": "MoveL",
+      "point": "1a65f6867a594ccebb6e958698109fee"
+    },
+    {
+      "type": "DO",
+      "channel": 1,
+      "on": 1
+    },
+    {
+      "type": "Wait",
+      "seconds": 0.3
+    },
+    {
+      "type": "MoveL",
+      "point": "5b0322458cfc47c6ac1541a4521358e4"
+    },
+    {
+      "type": "MoveJ",
+      "point": "edb199375d084282b7429c9e829fbace"
+    },
+    {
+      "type": "MoveL",
+      "point": "909120ca5c854727b4ff88c15744bcff"
+    },
+    {
+      "type": "DO",
+      "channel": 1,
+      "on": 0
+    },
+    {
+      "type": "DO",
+      "channel": 2,
+      "on": 1
+    },
+    {
+      "type": "Wait",
+      "seconds": 0.3
+    },
+    {
+      "type": "DO",
+      "channel": 2,
+      "on": 0
+    },
+    {
+      "type": "MoveL",
+      "point": "edb199375d084282b7429c9e829fbace"
+    },
+    {
+      "type": "If",
+      "signal": "RED",
+      "equals": 1
+    },
+    {
+      "type": "Stop program"
+    },
+    {
+      "type": "EndIf"
+    },
+    {
+      "type": "EndIf"
+    },
+
+
+
+
+
+    {
+      "type": "If",
+      "signal": "BLACK",
+      "equals": 0
+    },
+    {
+      "type": "MoveJ",
+      "point": "5b0322458cfc47c6ac1541a4521358e4"
+    },
+    {
+      "type": "MoveL",
+      "point": "1a65f6867a594ccebb6e958698109fee"
+    },
+    {
+      "type": "DO",
+      "channel": 1,
+      "on": 1
+    },
+    {
+      "type": "Wait",
+      "seconds": 0.3
+    },
+    {
+      "type": "MoveL",
+      "point": "5b0322458cfc47c6ac1541a4521358e4"
+    },
+    {
+      "type": "MoveJ",
+      "point": "d3c02a1744ad4fd09858db77916af93a"
+    },
+    {
+      "type": "MoveL",
+      "point": "f3476a5613bf4461a896649f2d6a224b"
+    },
+    {
+      "type": "DO",
+      "channel": 1,
+      "on": 0
+    },
+    {
+      "type": "DO",
+      "channel": 2,
+      "on": 1
+    },
+    {
+      "type": "Wait",
+      "seconds": 0.3
+    },
+    {
+      "type": "DO",
+      "channel": 2,
+      "on": 0
+    },
+    {
+      "type": "MoveL",
+      "point": "d3c02a1744ad4fd09858db77916af93a"
+    },
+    {
+      "type": "If",
+      "signal": "BLACK",
+      "equals": 1
+    },
+    {
+      "type": "Stop program"
+    },
+    {
+      "type": "EndIf"
+    },
+    {
+      "type": "EndIf"
+    },
+
+
+
+
+
+    {
+      "type": "If",
+      "signal": "RED",
+      "equals": 1
+    },
+    {
+      "type": "MoveJ",
+      "point": "5b0322458cfc47c6ac1541a4521358e4"
+    },
+    {
+      "type": "MoveL",
+      "point": "1a65f6867a594ccebb6e958698109fee"
+    },
+    {
+      "type": "DO",
+      "channel": 1,
+      "on": 1
+    },
+    {
+      "type": "Wait",
+      "seconds": 0.3
+    },
+    {
+      "type": "MoveL",
+      "point": "5b0322458cfc47c6ac1541a4521358e4"
+    },
+    {
+      "type": "MoveJ",
+      "point": "7fb2bb6c6dd240aa889e69c4b559451c"
+    },
+    {
+      "type": "MoveL",
+      "point": "e40e6552de9b41c39802838d45087d6f"
+    },
+    {
+      "type": "DO",
+      "channel": 1,
+      "on": 0
+    },
+    {
+      "type": "DO",
+      "channel": 2,
+      "on": 1
+    },
+    {
+      "type": "Wait",
+      "seconds": 0.3
+    },
+    {
+      "type": "DO",
+      "channel": 2,
+      "on": 0
+    },
+    {
+      "type": "MoveL",
+      "point": "7fb2bb6c6dd240aa889e69c4b559451c"
+    },
+    {
+      "type": "If",
+      "signal": "RED",
+      "equals": 1
+    },
+    {
+      "type": "Stop program"
+    },
+    {
+      "type": "EndIf"
+    },
+    {
+      "type": "EndIf"
+    },
+
+
+
+
+    {
+      "type": "If",
+      "signal": "BLACK",
+      "equals": 0
+    },
+    {
+      "type": "MoveJ",
+      "point": "5b0322458cfc47c6ac1541a4521358e4"
+    },
+    {
+      "type": "MoveL",
+      "point": "1a65f6867a594ccebb6e958698109fee"
+    },
+    {
+      "type": "DO",
+      "channel": 1,
+      "on": 1
+    },
+    {
+      "type": "Wait",
+      "seconds": 0.3
+    },
+    {
+      "type": "MoveL",
+      "point": "5b0322458cfc47c6ac1541a4521358e4"
+    },
+    {
+      "type": "MoveJ",
+      "point": "20919572b3ba4cc88f3d3377fd094ef4"
+    },
+    {
+      "type": "MoveL",
+      "point": "85f7ac60b3b94a6bb2d22c51d52841f1"
+    },
+    {
+      "type": "DO",
+      "channel": 1,
+      "on": 0
+    },
+    {
+      "type": "DO",
+      "channel": 2,
+      "on": 1
+    },
+    {
+      "type": "Wait",
+      "seconds": 0.3
+    },
+    {
+      "type": "DO",
+      "channel": 2,
+      "on": 0
+    },
+    {
+      "type": "MoveL",
+      "point": "20919572b3ba4cc88f3d3377fd094ef4"
+    },
+    {
+      "type": "If",
+      "signal": "BLACK",
+      "equals": 1
+    },
+    {
+      "type": "Stop program"
+    },
+    {
+      "type": "EndIf"
+    },
+    {
+      "type": "EndIf"
+    },
+
+
+
+
+    {
+      "type": "If",
+      "signal": "RED",
+      "equals": 1
+    },
+    {
+      "type": "MoveJ",
+      "point": "5b0322458cfc47c6ac1541a4521358e4"
+    },
+    {
+      "type": "MoveL",
+      "point": "1a65f6867a594ccebb6e958698109fee"
+    },
+    {
+      "type": "DO",
+      "channel": 1,
+      "on": 1
+    },
+    {
+      "type": "Wait",
+      "seconds": 0.3
+    },
+    {
+      "type": "MoveL",
+      "point": "5b0322458cfc47c6ac1541a4521358e4"
+    },
+    {
+      "type": "MoveJ",
+      "point": "9dc77ca448994e2ebfd618b1d90f5d9f"
+    },
+    {
+      "type": "MoveL",
+      "point": "2418fdcda6ae465f95f9f1b3cc3251ad"
+    },
+    {
+      "type": "DO",
+      "channel": 1,
+      "on": 0
+    },
+    {
+      "type": "DO",
+      "channel": 2,
+      "on": 1
+    },
+    {
+      "type": "Wait",
+      "seconds": 0.3
+    },
+    {
+      "type": "DO",
+      "channel": 2,
+      "on": 0
+    },
+    {
+      "type": "MoveL",
+      "point": "9dc77ca448994e2ebfd618b1d90f5d9f"
+    },
+    {
+      "type": "If",
+      "signal": "RED",
+      "equals": 1
+    },
+    {
+      "type": "Stop program"
+    },
+    {
+      "type": "EndIf"
+    },
+    {
+      "type": "EndIf"
+    },
+
+
+
+
+    {
+      "type": "If",
+      "signal": "BLACK",
+      "equals": 0
+    },
+    {
+      "type": "MoveJ",
+      "point": "5b0322458cfc47c6ac1541a4521358e4"
+    },
+    {
+      "type": "MoveL",
+      "point": "1a65f6867a594ccebb6e958698109fee"
+    },
+    {
+      "type": "DO",
+      "channel": 1,
+      "on": 1
+    },
+    {
+      "type": "Wait",
+      "seconds": 0.3
+    },
+    {
+      "type": "MoveL",
+      "point": "5b0322458cfc47c6ac1541a4521358e4"
+    },
+    {
+      "type": "MoveJ",
+      "point": "1a62fe11f54347edac674e999cfa7188"
+    },
+    {
+      "type": "MoveL",
+      "point": "56d0e34e07f540eeb7df63fdde051dd9"
+    },
+    {
+      "type": "DO",
+      "channel": 1,
+      "on": 0
+    },
+    {
+      "type": "DO",
+      "channel": 2,
+      "on": 1
+    },
+    {
+      "type": "Wait",
+      "seconds": 0.3
+    },
+    {
+      "type": "DO",
+      "channel": 2,
+      "on": 0
+    },
+    {
+      "type": "MoveL",
+      "point": "1a62fe11f54347edac674e999cfa7188"
+    },
+    {
+      "type": "If",
+      "signal": "BLACK",
+      "equals": 1
+    },
+    {
+      "type": "Stop program"
+    },
+    {
+      "type": "EndIf"
+    },
+    {
+      "type": "EndIf"
+    }
+  ]
+}
